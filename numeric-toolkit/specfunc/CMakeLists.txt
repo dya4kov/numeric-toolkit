@@ -4,10 +4,12 @@ set(LIB_NAME "${PROJECT_SHORT_NAME}-${DIR_NAME}")
 
 add_subdirectory(bessel)
 add_subdirectory(fermi-dirac)
+add_subdirectory(gamma)
 
 add_library(${LIB_NAME} SHARED
 	${BESSEL_SRC}
 	${FERMI_DIRAC_SRC}
+	${GAMMA_SRC}
 )
 target_link_libraries(${LIB_NAME} PUBLIC	
 	GSL::gsl 
